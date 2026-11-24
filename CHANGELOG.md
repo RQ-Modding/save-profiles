@@ -3,6 +3,11 @@
 Each section is a version of the mod, the `version` in `mod.json`. The release workflow copies the
 section of a tagged version into the release notes.
 
+## 1.3.1
+
+- The mod no longer calls `rq.saves.install()`, deprecated in loader 2.70.0: the engine places the
+  game's patch when the game starts. No change in the game.
+
 ## 1.3.0
 
 Needs loader 2.65.0.

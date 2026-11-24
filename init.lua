@@ -15,10 +15,6 @@
 
 rq.log("Save Profiles: title-screen manager (file work lives in rq.saves)")
 
-if not rq.saves.install() then
-  error("save-profiles: rq.saves.install failed (see logs/rqmod.log)")
-end
-
 local ui = rq.uikit
 
 local NAME_MAX = 40
